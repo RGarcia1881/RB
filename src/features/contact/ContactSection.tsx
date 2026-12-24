@@ -158,27 +158,6 @@ export function ContactSection() {
             <span className="text-secondary">{t.contact.location}</span>
           </div>
         </div>
-
-        {/* Social Links */}
-        <div className="mt-14">
-          <p className="text-xs sm:text-sm font-abel uppercase text-secondary tracking-[0.25em] mb-5">
-            {t.contact.socialHeading}
-          </p>
-          <div className="flex justify-center gap-5">
-            {SITE_CONFIG.socials.map((social) => (
-              <a
-                key={social.name}
-                href={social.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={social.name}
-                className="w-12 h-12 rounded-full bg-surface-card border border-subtle text-secondary hover:text-white hover:bg-accent hover:border-accent hover:-translate-y-1 flex items-center justify-center text-2xl transition-all duration-300 shadow-sm"
-              >
-                <i className={`bx ${social.icon}`} aria-hidden="true" />
-              </a>
-            ))}
-          </div>
-        </div>
       </div>
     </SectionContainer>
   );

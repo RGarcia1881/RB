@@ -114,9 +114,9 @@ export interface Translations {
     errorMessage: string;
     downloadCv: string;
     location: string;
-    socialHeading: string;
   };
   footer: {
+    socialHeading: string;
     rights: string;
     builtWith: string;
     backToTop: string;

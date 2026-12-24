@@ -1,3 +1,4 @@
+import { IMAGES } from "../../assets/images";
 import { SITE_CONFIG } from "../../config/site";
 import { useLanguage } from "../../hooks/useLanguage";
 import { useTheme } from "../../hooks/useTheme";
@@ -14,7 +15,7 @@ export function HeroSection() {
       {/* Left photo with responsive gradient mask */}
       <div className="relative w-full md:w-1/2 h-[42vh] sm:h-[50vh] md:h-screen shrink-0">
         <img
-          src="/Home.jpg"
+          src={IMAGES.hero}
           alt={SITE_CONFIG.author}
           className="w-full h-full object-cover object-top md:object-left hero-image-mask"
         />
@@ -32,17 +33,17 @@ export function HeroSection() {
       {/* Right content column */}
       <div className="relative w-full md:w-1/2 flex-1 flex flex-col justify-center items-center text-center px-6 py-12 md:py-0 bg-dot-pattern">
         <div className="relative z-10 flex flex-col items-center max-w-lg">
-          <p className="text-secondary text-sm sm:text-base font-abel tracking-[0.3em] uppercase mb-2 animate-fade-in">
+          <h2 className="text-secondary text-lg font-roboto mb-1 animate-fade-in">
             {t.hero.greeting}
-          </p>
+          </h2>
 
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-roboto font-semibold text-accent tracking-tight animate-fade-in stagger-1">
+          <h1 className="text-4xl md:text-5xl text-accent font-roboto animate-fade-in stagger-1">
             {SITE_CONFIG.brandName}
           </h1>
 
-          <div className="my-4 h-[2px] w-16 bg-accent/70 rounded-full animate-fade-in stagger-2" />
+          <div className="my-3 h-[2px] w-16 bg-secondary/70 rounded-full animate-fade-in stagger-2" />
 
-          <p className="text-secondary text-sm sm:text-base md:text-lg tracking-[0.18em] font-abel uppercase mb-7 animate-fade-in stagger-2">
+          <p className="text-secondary text-base md:text-lg tracking-wide font-abel mb-6 animate-fade-in stagger-2">
             {t.hero.profession}
           </p>
 

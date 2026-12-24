@@ -1,3 +1,8 @@
+@theme {
+  --font-abel: "Abel", sans-serif;
+  --font-roboto: "Roboto", sans-serif;
+}
+
 @theme inline {
   --color-surface: var(--surface);
   --color-surface-elevated: var(--surface-elevated);
@@ -9,9 +14,6 @@
   --color-subtle: var(--border-subtle);
   --color-strong: var(--border-strong);
   --color-ring-track: var(--ring-track);
-
-  --font-abel: "Abel", sans-serif;
-  --font-roboto: "Roboto", sans-serif;
 }
 
 @layer base {
@@ -51,7 +53,6 @@
   body {
     background-color: var(--surface);
     color: var(--primary);
-    font-family: var(--font-roboto);
     overflow-x: hidden;
   }
 

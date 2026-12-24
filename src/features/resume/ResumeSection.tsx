@@ -45,13 +45,13 @@ export function ResumeSection() {
                         <span className="md:hidden inline-block mb-2 px-3 py-1 rounded-full text-[11px] font-abel uppercase tracking-wider bg-accent/10 text-accent">
                           {item.period}
                         </span>
-                        <h3 className="text-sm sm:text-base font-roboto font-medium uppercase text-primary">
+                        <h3 className="text-sm font-roboto uppercase text-primary">
                           {item.institution}
                         </h3>
-                        <p className="text-xs sm:text-sm font-roboto text-secondary mt-1">
+                        <p className="text-xs font-roboto text-secondary mt-1">
                           {item.detail}
                         </p>
-                        <p className="text-sm sm:text-base text-accent font-abel uppercase tracking-wider mt-2">
+                        <p className="text-sm text-accent font-abel uppercase mt-1.5">
                           {item.title}
                         </p>
                       </article>
@@ -78,13 +78,13 @@ export function ResumeSection() {
                         <span className="md:hidden inline-block mb-2 px-3 py-1 rounded-full text-[11px] font-abel uppercase tracking-wider bg-accent/10 text-accent">
                           {item.period}
                         </span>
-                        <h3 className="text-sm sm:text-base font-roboto font-medium uppercase text-primary">
+                        <h3 className="text-sm font-roboto uppercase text-primary">
                           {item.institution}
                         </h3>
-                        <p className="text-xs sm:text-sm font-roboto text-secondary mt-1">
+                        <p className="text-xs font-roboto text-secondary mt-1">
                           {item.detail}
                         </p>
-                        <p className="text-sm sm:text-base text-accent font-abel uppercase tracking-wider mt-2">
+                        <p className="text-sm text-accent font-abel uppercase mt-1.5">
                           {item.title}
                         </p>
                       </article>
@@ -98,7 +98,7 @@ export function ResumeSection() {
 
         {/* Awards & Recognitions */}
         <div className="mt-20 max-w-3xl mx-auto">
-          <h3 className="text-lg sm:text-xl font-roboto font-medium uppercase tracking-wider text-primary text-center mb-8">
+          <h3 className="text-xl font-bold uppercase text-primary text-center mb-8">
             {t.resume.awardsTitle}
           </h3>
           <div className="grid grid-cols-1 gap-5">

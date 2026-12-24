@@ -1,3 +1,4 @@
+import { IMAGES } from "../assets/images";
 import type { Language, SectionId, SocialLink } from "../types/portfolio";
 
 export const SITE_CONFIG = {
@@ -11,12 +12,12 @@ export const SITE_CONFIG = {
     emailHref: "mailto:rgb101001@gmail.com",
   },
   cvFiles: {
-    es: "/RBautistaCVEsp.pdf",
-    en: "/RBautistaCVEng.pdf",
+    es: "/cv/RBautistaCVEsp.pdf",
+    en: "/cv/RBautistaCVEng.pdf",
   } satisfies Record<Language, string>,
   logos: {
-    light: "/RBG.png",
-    dark: "/RBW.png",
+    light: IMAGES.logoLight,
+    dark: IMAGES.logoDark,
   },
   sectionIds: [
     "home",

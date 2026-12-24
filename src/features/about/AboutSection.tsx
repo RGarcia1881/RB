@@ -1,3 +1,4 @@
+import { IMAGES } from "../../assets/images";
 import { SectionContainer } from "../../components/ui/SectionContainer";
 import { SectionHeader } from "../../components/ui/SectionHeader";
 import { SkillRing } from "../../components/ui/SkillRing";
@@ -18,7 +19,7 @@ export function AboutSection() {
             className="absolute -inset-1 rounded-full bg-gradient-to-tr from-accent via-transparent to-primary opacity-70 animate-pulse-glow"
           />
           <img
-            src="/About.jpg"
+            src={IMAGES.about}
             alt={SITE_CONFIG.author}
             loading="lazy"
             className="relative w-full h-full object-cover rounded-full border-4 border-surface-elevated transition-transform duration-500 hover:scale-105"
@@ -31,12 +32,12 @@ export function AboutSection() {
           className="mb-6 md:mb-8"
         />
 
-        <p className="text-secondary font-abel max-w-2xl mx-auto mb-14 text-base sm:text-lg leading-relaxed">
+        <p className="text-secondary font-abel max-w-2xl mx-auto mb-14 uppercase text-sm md:text-base leading-relaxed">
           {t.about.description}
         </p>
 
         {/* Core Technologies */}
-        <h3 className="text-accent font-roboto font-medium text-lg sm:text-xl uppercase tracking-[0.15em] mb-8">
+        <h3 className="text-accent font-roboto text-xl md:text-2xl uppercase tracking-wide mb-8">
           {t.about.coreTech}
         </h3>
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 justify-items-center mb-16">
@@ -51,7 +52,7 @@ export function AboutSection() {
         </div>
 
         {/* Familiar Technologies */}
-        <h3 className="text-accent font-roboto font-medium text-lg sm:text-xl uppercase tracking-[0.15em] mb-8">
+        <h3 className="text-accent font-roboto text-xl md:text-2xl uppercase tracking-wide mb-8">
           {t.about.familiarTech}
         </h3>
         <div className="flex flex-wrap justify-center items-center gap-3 sm:gap-4">

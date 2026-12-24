@@ -11,11 +11,11 @@ export function SectionHeader({
 }: SectionHeaderProps) {
   return (
     <header className={`text-center mb-12 md:mb-16 ${className}`}>
-      <p className="text-xs sm:text-sm font-abel text-secondary uppercase tracking-[0.25em] mb-2">
+      <p className="text-sm font-abel text-secondary uppercase tracking-widest mb-2">
         {eyebrow}
       </p>
-      <div className="mx-auto mb-4 h-[2px] w-10 bg-accent rounded-full" />
-      <h2 className="text-2xl sm:text-3xl md:text-4xl font-roboto font-medium text-primary uppercase tracking-wide">
+      <div className="mx-auto mb-4 h-[2px] w-6 bg-secondary rounded-full" />
+      <h2 className="text-2xl md:text-3xl font-roboto text-primary uppercase">
         {title}
       </h2>
     </header>

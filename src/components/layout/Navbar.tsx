@@ -71,7 +71,7 @@ export function Navbar() {
         </a>
 
         {/* Desktop Links */}
-        <ul className="hidden md:flex items-center gap-7 font-abel text-sm uppercase tracking-wider">
+        <ul className="hidden md:flex items-center gap-7 font-abel text-base uppercase">
           {SITE_CONFIG.sectionIds.map((id) => {
             const isActive = activeSection === id;
             return (

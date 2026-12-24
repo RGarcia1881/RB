@@ -1,3 +1,4 @@
+import { IMAGES } from "../assets/images";
 import type {
   CoreSkill,
   FamiliarTech,
@@ -35,7 +36,7 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: "studyeasy",
     title: "StudyEasy",
-    image: "/Study.png",
+    image: IMAGES.projects.studyeasy,
     category: "UI/UX",
     link: "https://github.com/RGarcia1881/StudyEasy.git",
     tags: ["UI/UX", "Web App", "Education"],
@@ -43,7 +44,7 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: "banklytics",
     title: "Banklytics",
-    image: "/Banklytics.png",
+    image: IMAGES.projects.banklytics,
     category: "Analytics",
     link: "https://github.com/dfrancohdez/proyecto-distribuidos.git",
     tags: ["Distributed Systems", "Data Analytics", "Dashboard"],
@@ -51,7 +52,7 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: "water-status",
     title: "Water Status",
-    image: "/Water.png",
+    image: IMAGES.projects.waterStatus,
     category: "Machine Learning",
     link: "https://github.com/RGarcia1881/NeuronalNet.git",
     tags: ["Neural Networks", "Python", "Classification"],

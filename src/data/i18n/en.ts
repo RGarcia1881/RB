@@ -148,9 +148,9 @@ export const en: Translations = {
       "Something went wrong sending your message. Please try again or email me directly.",
     downloadCv: "Download CV (EN)",
     location: "Mexico City, MX",
-    socialHeading: "BEHIND THE SCENES",
   },
   footer: {
+    socialHeading: "BEHIND THE SCENES",
     rights: "All rights reserved.",
     builtWith: "Built with React, TypeScript & Tailwind CSS.",
     backToTop: "Back to top",
